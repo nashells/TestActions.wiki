@@ -7,3 +7,4 @@ Welcome to the TestActions wiki!
 今度は大丈夫？
 
 今度はどうだ？
+[Google](https://www.google.co.jp)
